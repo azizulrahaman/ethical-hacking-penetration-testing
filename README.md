@@ -1,64 +1,43 @@
-# ethical-hacking-penetration-testing
-Ethical Hacking &amp; Penetration Testing — HTB Walkthroughs, OSINT, Path Traversal, Compliance | Touro University
-# 🔐 Ethical Hacking & Penetration Testing
+# Ethical Hacking & Penetration Testing
 
-**Touro University — Graduate School of Technology**  
-**Student:** Md Azizul Rahaman   
-**Tools:** Kali Linux, Metasploit, Burp Suite, Nmap, OSINT tools
+Write-ups from my M.S. in Cybersecurity and Network Administration at Touro University, plus Hack The Box and VulnHub machines I completed in my own lab. Each PDF is my own step-by-step report with screenshots.
 
----
+**Md Azizul Rahaman** · [Portfolio](https://azizulrahaman.com) · [LinkedIn](https://www.linkedin.com/in/azizulrahaman)
 
-## 📚 Assignments
+## Hack The Box
 
-| # | Topic |
-|---|-------|
-| 01 | Researching Penetration Testing |
-| 02 | Comparing Penetration Testing Tools |
-| 03 | Compliance Requirements |
-| 05 | Path Traversal Attack |
+| Machine | OS | What I exploited | Write-up |
+| --- | --- | --- | --- |
+| Blue | Windows | EternalBlue (MS17-010) in SMBv1 | [PDF](02-hackthebox-machines/HTB%20Blue%20machine.pdf) |
+| Legacy | Windows | MS08-067 (CVE-2008-4250) in the Windows Server service | [PDF](02-hackthebox-machines/HTB%20Hack%20The%20Box%20Legacy.pdf) |
+| Driver | Windows | An SCF file made the target send its NTLM hash to Responder; I cracked it with John the Ripper, logged in with Evil-WinRM, and escalated with PrintNightmare (CVE-2021-1675) | [PDF](02-hackthebox-machines/HTB%20Driver_HackTheBox.pdf) |
+| Lame | Linux | Samba 3.0.20 "username map script" remote code execution (CVE-2007-2447) with Metasploit | [PDF](02-hackthebox-machines/HTB%20Mystery%20Box%20Lame.pdf) |
+| Cap | Linux | An IDOR flaw exposed a packet capture with a plaintext FTP password; a misconfigured Linux capability on Python gave root | [PDF](02-hackthebox-machines/HTB%20Cap%20Machine.pdf) |
+| Sau | Linux | SSRF in Request-Baskets chained into command injection in Maltrail, then a sudo misconfiguration for root | [PDF](02-hackthebox-machines/HTB%20Sau.pdf) |
+| Starting Point | Mixed | Beginner machines, including Fawn (anonymous FTP), Dancing, and Redeemer | [PDF](02-hackthebox-machines/HTB%20Starting%20Point%20All%20Machines%2001.pdf) |
 
----
+## VulnHub
 
-## 🎯 HackTheBox Walkthroughs
+| Machine | What I did | Write-up |
+| --- | --- | --- |
+| GoldenEye | Web enumeration, a POP3 password attack with Hydra, access to Moodle, and a local privilege escalation exploit (Exploit-DB 37292) for root, all in an isolated VirtualBox network | [PDF](05-virtual-machines-labs/GoldenEye.pdf) |
 
-| Machine | Difficulty | Key Techniques |
-|---------|-----------|----------------|
-| Driver | Easy | PrintNightmare, SMB exploitation |
-| GoldenEye | Medium | OSINT, web exploitation |
-| Blue | Easy | EternalBlue (MS17-010) |
-| Sau | Easy | SSRF, command injection |
-| Lame | Easy | Samba exploitation |
-| Legacy | Easy | MS08-067 exploitation |
-| Starting Point 01 | Beginner | Basic enumeration |
-| Starting Point 02 | Beginner | Service exploitation |
+## Reconnaissance
 
----
+| Lab | What I did | Report |
+| --- | --- | --- |
+| DNS lookups | Passive reconnaissance with nslookup, whois, and dig, including reverse DNS lookups | [PDF](05-virtual-machines-labs/DNS%20Lookup.pdf) |
+| OSINT investigation | Built a sock-puppet account and tested how much personal information tools such as WhatsMyName, Namechk, and Google dorking can uncover | [PDF](04-osint/OSINT.pdf) |
 
-## 🔍 Additional Labs
+## Coursework
 
-| Lab | Topic |
-|-----|-------|
-| DNS Lookup | DNS enumeration and reconnaissance |
-| OSINT | Open Source Intelligence gathering |
-| Lloyds Banking Group | Security case study |
+- [Comparing penetration testing methodologies](01-academic-assignments/Assignment%2002%20-%20Comparing%20Pentesting%20Methodologies.pdf)
+- [Compliance requirements and local restrictions](01-academic-assignments/Assignment%2003%20-%20Compliance%20Requirements%20and%20Local%20Restrictions.pdf)
 
----
+## Tools
 
-## 🛠️ Tools Used
+Kali Linux · Nmap · Metasploit · Searchsploit · Responder · John the Ripper · Hydra · Evil-WinRM · Wireshark
 
-- **Kali Linux** — Penetration testing OS
-- **Metasploit Framework** — Exploitation framework
-- **Nmap** — Network scanning and enumeration
-- **Burp Suite** — Web application testing
-- **OSINT Tools** — Reconnaissance and intelligence gathering
+## Scope
 
----
-
-## ⚠️ Disclaimer
-All activities conducted in isolated lab environments for educational purposes only.
-
----
-
-## 🔗 Connect
-- GitHub: [azizulrahaman](https://github.com/azizulrahaman)
-- LinkedIn: [in/azizulrahaman](https://linkedin.com/in/azizulrahaman)
+All work was done on Hack The Box, on VulnHub machines in my own isolated lab, or as course assignments. No real systems were attacked.
